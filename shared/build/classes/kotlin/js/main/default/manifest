@@ -1,0 +1,10 @@
+abi_version=2.4.0
+builtins_platform=JS
+compiler_version=2.4.0
+ir_signature_versions=1,2
+jsOutputName=VangtiChai-shared
+language_features=+AllowAnyAsAnActualTypeForExpectInterface +MultiPlatformProjects
+metadata_version=2.4.0
+serializedIrFileFingerprints=32x6y7irkv6x9.1pbkau02z07n pmqyniwenb8c.16udnue7hcopd 3bd5xozxo74ap.2qyr2czf2629h 2fzd1k0nwafem.1qj1ezmz9vld2 39v826k6wcczi.2861vcj187jkd 18vo72vcujbjy.1w83fz1c5x3sq 2co99irz5i0z5.2z0b4k4ixkq1r
+serializedKlibFingerprint=2iwwv3ip9my1y.j28vofi9k2kq
+unique_name=VangtiChai\:shared

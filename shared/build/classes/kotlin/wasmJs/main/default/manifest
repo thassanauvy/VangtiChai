@@ -1,0 +1,11 @@
+abi_version=2.4.0
+builtins_platform=WASM
+compiler_version=2.4.0
+ir_signature_versions=1,2
+jsOutputName=VangtiChai-shared
+language_features=+AllowAnyAsAnActualTypeForExpectInterface +JsAllowImplementingFunctionInterface +MultiPlatformProjects
+metadata_version=2.4.0
+serializedIrFileFingerprints=32x6y7irkv6x9.1pbkau02z07n pmqyniwenb8c.16udnue7hcopd 3bd5xozxo74ap.2qyr2czf2629h 1pdx9c7knczh1.245rzdwasghvg 1t7w4s5qcpxhr.3ikgyr3tx1lma 18vo72vcujbjy.1w83fz1c5x3sq 1ikak7aq6o4xq.34394ai47zlbw
+serializedKlibFingerprint=b7vjo1nxllv4.bs01cqszh386
+unique_name=VangtiChai\:shared
+wasm_targets=wasm-js

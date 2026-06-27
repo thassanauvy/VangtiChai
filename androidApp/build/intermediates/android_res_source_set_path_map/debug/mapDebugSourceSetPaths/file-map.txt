@@ -1,0 +1,41 @@
+com.hassan.vangtichai.androidApp-pngs-0 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/build/generated/res/pngs/debug
+com.hassan.vangtichai.androidApp-updated_navigation_xml-1 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/build/generated/updated_navigation_xml/debug
+com.hassan.vangtichai.androidApp-packageDebugResources-2 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.hassan.vangtichai.androidApp-packageDebugResources-3 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.hassan.vangtichai.androidApp-debug-4 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/build/intermediates/merged_res/debug/mergeDebugResources
+com.hassan.vangtichai.androidApp-debug-5 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/src/debug/res
+com.hassan.vangtichai.androidApp-main-6 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/androidApp/src/main/res
+com.hassan.vangtichai.androidApp-packageAndroidMainResources-7 /home/thassanauvy/University/Summer '26/CSE489/VangtiChai/shared/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
+com.hassan.vangtichai.androidApp-foundation-8 /root/.gradle/caches/9.1.0/transforms/0088fb63e28a2cd026e29618d93d24fa/transformed/foundation/res
+com.hassan.vangtichai.androidApp-lifecycle-viewmodel-9 /root/.gradle/caches/9.1.0/transforms/03b2d900de1a69f51d9edab15f24b6b1/transformed/lifecycle-viewmodel/res
+com.hassan.vangtichai.androidApp-savedstate-10 /root/.gradle/caches/9.1.0/transforms/0ba51aaf5d5646548ca701833014f3f5/transformed/savedstate/res
+com.hassan.vangtichai.androidApp-lifecycle-viewmodel-ktx-2.11.0-beta01-11 /root/.gradle/caches/9.1.0/transforms/1b3871d8d65ea48de4d1ddd9a0a1b515/transformed/lifecycle-viewmodel-ktx-2.11.0-beta01/res
+com.hassan.vangtichai.androidApp-activity-1.13.0-12 /root/.gradle/caches/9.1.0/transforms/1eed3a8bfbf49e0aef7dd3412967d2f7/transformed/activity-1.13.0/res
+com.hassan.vangtichai.androidApp-material3-13 /root/.gradle/caches/9.1.0/transforms/302c9dee79bb88a94d5e3428077bb45f/transformed/material3/res
+com.hassan.vangtichai.androidApp-emoji2-1.4.0-14 /root/.gradle/caches/9.1.0/transforms/334e4e19ecace477f35023f8709bd814/transformed/emoji2-1.4.0/res
+com.hassan.vangtichai.androidApp-lifecycle-runtime-15 /root/.gradle/caches/9.1.0/transforms/3adc8df38539335fc5056cb52b38cedf/transformed/lifecycle-runtime/res
+com.hassan.vangtichai.androidApp-customview-poolingcontainer-1.0.0-16 /root/.gradle/caches/9.1.0/transforms/3e51b067216ece601a03f27ef11032cc/transformed/customview-poolingcontainer-1.0.0/res
+com.hassan.vangtichai.androidApp-lifecycle-livedata-core-2.11.0-beta01-17 /root/.gradle/caches/9.1.0/transforms/475c88a6745df2f09b2da77139474a92/transformed/lifecycle-livedata-core-2.11.0-beta01/res
+com.hassan.vangtichai.androidApp-tracing-1.2.0-18 /root/.gradle/caches/9.1.0/transforms/66884bc45718249c187ad5931b9fc169/transformed/tracing-1.2.0/res
+com.hassan.vangtichai.androidApp-graphics-path-1.0.1-19 /root/.gradle/caches/9.1.0/transforms/697b58af06dbb38727d33c5649885a0e/transformed/graphics-path-1.0.1/res
+com.hassan.vangtichai.androidApp-navigationevent-20 /root/.gradle/caches/9.1.0/transforms/6b8a04fe204e7faeccefb4031c245e84/transformed/navigationevent/res
+com.hassan.vangtichai.androidApp-window-1.5.0-21 /root/.gradle/caches/9.1.0/transforms/6bed4090e5fdc0e6b5db4c6ef8cd06fa/transformed/window-1.5.0/res
+com.hassan.vangtichai.androidApp-runtime-saveable-22 /root/.gradle/caches/9.1.0/transforms/6cba60ab94b21e4d71ae3fa6ee69e436/transformed/runtime-saveable/res
+com.hassan.vangtichai.androidApp-annotation-experimental-1.4.1-23 /root/.gradle/caches/9.1.0/transforms/72942d1cdda56c1ce0fb5a4ce9459db7/transformed/annotation-experimental-1.4.1/res
+com.hassan.vangtichai.androidApp-savedstate-ktx-1.4.0-24 /root/.gradle/caches/9.1.0/transforms/7368a16be3a26fc9b6f0fd3b93735929/transformed/savedstate-ktx-1.4.0/res
+com.hassan.vangtichai.androidApp-lifecycle-livedata-core-ktx-2.11.0-beta01-25 /root/.gradle/caches/9.1.0/transforms/890d53a6e98b77cda7770bd171645b4f/transformed/lifecycle-livedata-core-ktx-2.11.0-beta01/res
+com.hassan.vangtichai.androidApp-core-viewtree-1.0.0-26 /root/.gradle/caches/9.1.0/transforms/8dc8193719b6bb9893027d2c974d40ef/transformed/core-viewtree-1.0.0/res
+com.hassan.vangtichai.androidApp-startup-runtime-1.1.1-27 /root/.gradle/caches/9.1.0/transforms/903ebef70cd9dd3191f745afbb01691f/transformed/startup-runtime-1.1.1/res
+com.hassan.vangtichai.androidApp-ui-text-28 /root/.gradle/caches/9.1.0/transforms/9074f28a5d32e2f4b7a8cf0b33074ddb/transformed/ui-text/res
+com.hassan.vangtichai.androidApp-transition-1.6.0-29 /root/.gradle/caches/9.1.0/transforms/959652b0a51cde3a611b92c0d4fc63ca/transformed/transition-1.6.0/res
+com.hassan.vangtichai.androidApp-ui-30 /root/.gradle/caches/9.1.0/transforms/991496aab6715ce36d9da8e0cdf22fae/transformed/ui/res
+com.hassan.vangtichai.androidApp-core-1.18.0-31 /root/.gradle/caches/9.1.0/transforms/9d800c3d3bce3a8cfb8bdde9f0f8236d/transformed/core-1.18.0/res
+com.hassan.vangtichai.androidApp-lifecycle-process-2.11.0-beta01-32 /root/.gradle/caches/9.1.0/transforms/b420ef0194fbff970920c4bfa7e6b7db/transformed/lifecycle-process-2.11.0-beta01/res
+com.hassan.vangtichai.androidApp-core-ktx-1.18.0-33 /root/.gradle/caches/9.1.0/transforms/b748f658e5b142b3c88aee1e71c9b29a/transformed/core-ktx-1.18.0/res
+com.hassan.vangtichai.androidApp-ui-graphics-34 /root/.gradle/caches/9.1.0/transforms/b759c6a9b5811fcbf7d296f65c4c446f/transformed/ui-graphics/res
+com.hassan.vangtichai.androidApp-ui-tooling-35 /root/.gradle/caches/9.1.0/transforms/c371eb6e884f60a92a035d4fd7606319/transformed/ui-tooling/res
+com.hassan.vangtichai.androidApp-core-runtime-2.2.0-36 /root/.gradle/caches/9.1.0/transforms/c584ffdb50301fb00def644ccc150285/transformed/core-runtime-2.2.0/res
+com.hassan.vangtichai.androidApp-profileinstaller-1.4.0-37 /root/.gradle/caches/9.1.0/transforms/ebdb3ef2c1e6b4a20016f61c921223fb/transformed/profileinstaller-1.4.0/res
+com.hassan.vangtichai.androidApp-lifecycle-livedata-2.11.0-beta01-38 /root/.gradle/caches/9.1.0/transforms/f1d98e3d6eb5fbb5f6432a1ba3dfbcdb/transformed/lifecycle-livedata-2.11.0-beta01/res
+com.hassan.vangtichai.androidApp-activity-compose-1.13.0-39 /root/.gradle/caches/9.1.0/transforms/f241a54b2ed5cc7e5d1fb469bd75a3bc/transformed/activity-compose-1.13.0/res
+com.hassan.vangtichai.androidApp-activity-ktx-1.13.0-40 /root/.gradle/caches/9.1.0/transforms/f8c88daaa2d72d85da78279a4fdf8670/transformed/activity-ktx-1.13.0/res
