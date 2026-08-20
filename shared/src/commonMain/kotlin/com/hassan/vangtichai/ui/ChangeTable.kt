@@ -1,7 +1,10 @@
 package com.hassan.vangtichai.ui
 
 import androidx.compose.foundation.border
-import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
@@ -17,49 +20,62 @@ fun ChangeTable(
     items: List<ChangeItem>,
     modifier: Modifier = Modifier
 ) {
-
     Column(
         modifier = modifier
-            .border(1.dp, MaterialTheme.colorScheme.outline)
+            .border(
+                width = 1.dp,
+                color = MaterialTheme.colorScheme.outline
+            )
     ) {
 
+        // Header
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(10.dp)
+                .padding(
+                    horizontal = 8.dp,
+                    vertical = 6.dp
+                ),
+            verticalAlignment = Alignment.CenterVertically
         ) {
-
             Text(
-                "Note",
-                modifier = Modifier.weight(1f)
+                text = "Note",
+                style = MaterialTheme.typography.titleSmall,
+                modifier = Modifier.weight(0.65f)
             )
 
             Text(
-                "Count"
+                text = "Count",
+                style = MaterialTheme.typography.titleSmall,
+                modifier = Modifier.weight(0.35f)
             )
         }
 
-        LazyColumn {
-
+        // Table rows
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxWidth()
+                .weight(1f)
+        ) {
             items(items) { item ->
 
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(
-                            horizontal = 10.dp,
-                            vertical = 8.dp
+                            horizontal = 8.dp,
+                            vertical = 4.dp
                         ),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-
                     Text(
-                        text = "${item.note}",
-                        modifier = Modifier.weight(1f)
+                        text = item.note.toString(),
+                        modifier = Modifier.weight(0.65f)
                     )
 
                     Text(
-                        text = "${item.count}"
+                        text = item.count.toString(),
+                        modifier = Modifier.weight(0.35f)
                     )
                 }
             }

@@ -5,53 +5,58 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.hassan.vangtichai.viewmodel.MainViewModel
 
-private val keypad = listOf(
-
-    listOf(7,8,9),
-
-    listOf(4,5,6),
-
-    listOf(1,2,3)
-)
-
 @Composable
-fun Keypad(vm: MainViewModel) {
+fun Keypad(
+    vm: MainViewModel,
+    modifier: Modifier = Modifier,
+    buttonHeight: Dp = 52.dp
+) {
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
 
-    Column {
+        NumberRow(
+            7, 8, 9,
+            vm = vm,
+            buttonHeight = buttonHeight
+        )
 
-        NumberRow(7, 8, 9, vm)
+        NumberRow(
+            4, 5, 6,
+            vm = vm,
+            buttonHeight = buttonHeight
+        )
 
-        Spacer(Modifier.height(8.dp))
+        NumberRow(
+            1, 2, 3,
+            vm = vm,
+            buttonHeight = buttonHeight
+        )
 
-        NumberRow(4, 5, 6, vm)
-
-        Spacer(Modifier.height(8.dp))
-
-        NumberRow(1, 2, 3, vm)
-
-        Spacer(Modifier.height(8.dp))
-
-        Row {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
 
             Button(
                 onClick = { vm.clear() },
                 modifier = Modifier
-    .width(72.dp)
-    .height(72.dp)
+                    .weight(1f)
+                    .height(buttonHeight)
             ) {
                 Text("C")
             }
 
-            Spacer(Modifier.width(8.dp))
-
             Button(
                 onClick = { vm.appendDigit(0) },
                 modifier = Modifier
-    .width(72.dp)
-    .height(72.dp)
+                    .weight(1f)
+                    .height(buttonHeight)
             ) {
                 Text("0")
             }
@@ -64,38 +69,50 @@ private fun NumberRow(
     a: Int,
     b: Int,
     c: Int,
-    vm: MainViewModel
+    vm: MainViewModel,
+    buttonHeight: Dp
 ) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
 
-    Row {
+        NumberButton(
+            number = a,
+            vm = vm,
+            buttonHeight = buttonHeight,
+            modifier = Modifier.weight(1f)
+        )
 
-        NumberButton(a, vm)
+        NumberButton(
+            number = b,
+            vm = vm,
+            buttonHeight = buttonHeight,
+            modifier = Modifier.weight(1f)
+        )
 
-        Spacer(Modifier.width(8.dp))
-
-        NumberButton(b, vm)
-
-        Spacer(Modifier.width(8.dp))
-
-        NumberButton(c, vm)
+        NumberButton(
+            number = c,
+            vm = vm,
+            buttonHeight = buttonHeight,
+            modifier = Modifier.weight(1f)
+        )
     }
 }
 
 @Composable
 private fun NumberButton(
     number: Int,
-    vm: MainViewModel
+    vm: MainViewModel,
+    buttonHeight: Dp,
+    modifier: Modifier = Modifier
 ) {
-
     Button(
         onClick = {
             vm.appendDigit(number)
         },
-        modifier = Modifier
-    .width(72.dp)
-    .height(72.dp)
+        modifier = modifier.height(buttonHeight)
     ) {
-
         Text(number.toString())
     }
 }

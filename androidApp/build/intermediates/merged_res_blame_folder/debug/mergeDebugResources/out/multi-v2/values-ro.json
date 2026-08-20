@@ -1,27 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.hassan.vangtichai.androidApp-mergeDebugResources-1:/values-ro/values-ro.xml",
+            "outputFile": "com.hassan.vangtichai.androidApp-mergeDebugResources-34:/values-ro/values-ro.xml",
             "map": [
                 {
-                    "source": "/root/.gradle/caches/9.1.0/transforms/991496aab6715ce36d9da8e0cdf22fae/transformed/ui/res/values-ro/values-ro.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "107,214,311,395,492,594,682,760,847,938,1020,1108,1198,1271,1356,1430,1509,1584,1661,1728",
-                        "endColumns": "106,96,83,96,101,87,77,86,90,81,87,89,72,84,73,78,74,76,66,118",
-                        "endOffsets": "209,306,390,487,589,677,755,842,933,1015,1103,1193,1266,1351,1425,1504,1579,1656,1723,1842"
-                    },
-                    "to": {
-                        "startLines": "3,11,12,13,14,15,16,17,89,90,91,92,93,94,95,96,97,99,100,101",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "220,1054,1151,1235,1332,1434,1522,1600,9561,9652,9734,9822,9912,9985,10070,10144,10223,10399,10476,10543",
-                        "endColumns": "106,96,83,96,101,87,77,86,90,81,87,89,72,84,73,78,74,76,66,114",
-                        "endOffsets": "322,1146,1230,1327,1429,1517,1595,1682,9647,9729,9817,9907,9980,10065,10139,10218,10293,10471,10538,10653"
-                    }
-                },
-                {
-                    "source": "/root/.gradle/caches/9.1.0/transforms/302c9dee79bb88a94d5e3428077bb45f/transformed/material3/res/values-ro/values-ro.xml",
+                    "source": "/home/thassanauvy/.gradle/caches/9.1.0/transforms/6aa0224969d94dedf581710c29e7c8e6/transformed/material3/res/values-ro/values-ro.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -38,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "/root/.gradle/caches/9.1.0/transforms/9d800c3d3bce3a8cfb8bdde9f0f8236d/transformed/core-1.18.0/res/values-ro/values-ro.xml",
+                    "source": "/home/thassanauvy/.gradle/caches/9.1.0/transforms/09878a354450999d24e1c7a07607a478/transformed/core-1.18.0/res/values-ro/values-ro.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -55,7 +38,24 @@
                     }
                 },
                 {
-                    "source": "/root/.gradle/caches/9.1.0/transforms/0088fb63e28a2cd026e29618d93d24fa/transformed/foundation/res/values-ro/values-ro.xml",
+                    "source": "/home/thassanauvy/.gradle/caches/9.1.0/transforms/d5fbbd31dca2f5bcfa160123b634f4b7/transformed/ui/res/values-ro/values-ro.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "107,214,311,395,492,594,682,760,847,938,1020,1108,1198,1271,1356,1430,1509,1584,1661,1728",
+                        "endColumns": "106,96,83,96,101,87,77,86,90,81,87,89,72,84,73,78,74,76,66,118",
+                        "endOffsets": "209,306,390,487,589,677,755,842,933,1015,1103,1193,1266,1351,1425,1504,1579,1656,1723,1842"
+                    },
+                    "to": {
+                        "startLines": "3,11,12,13,14,15,16,17,89,90,91,92,93,94,95,96,97,99,100,101",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "220,1054,1151,1235,1332,1434,1522,1600,9561,9652,9734,9822,9912,9985,10070,10144,10223,10399,10476,10543",
+                        "endColumns": "106,96,83,96,101,87,77,86,90,81,87,89,72,84,73,78,74,76,66,114",
+                        "endOffsets": "322,1146,1230,1327,1429,1517,1595,1682,9647,9729,9817,9907,9980,10065,10139,10218,10293,10471,10538,10653"
+                    }
+                },
+                {
+                    "source": "/home/thassanauvy/.gradle/caches/9.1.0/transforms/12cfc9b03cda64f54a9dd0315120b76f/transformed/foundation/res/values-ro/values-ro.xml",
                     "from": {
                         "startLines": "2,3,4",
                         "startColumns": "4,4,4",
