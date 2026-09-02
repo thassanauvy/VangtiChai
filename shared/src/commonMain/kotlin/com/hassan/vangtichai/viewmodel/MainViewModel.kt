@@ -3,10 +3,11 @@ package com.hassan.vangtichai.viewmodel
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.ViewModel
 import com.hassan.vangtichai.logic.ChangeCalculator
 import com.hassan.vangtichai.model.ChangeItem
 
-class MainViewModel {
+class MainViewModel : ViewModel() {
 
     var amount by mutableStateOf(0)
         private set

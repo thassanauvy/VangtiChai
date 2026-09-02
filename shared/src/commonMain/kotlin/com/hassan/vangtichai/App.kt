@@ -4,18 +4,18 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.viewmodel.compose.viewModel
 import com.hassan.vangtichai.ui.ChangeTable
 import com.hassan.vangtichai.ui.Keypad
 import com.hassan.vangtichai.viewmodel.MainViewModel
 
 @Composable
 fun App() {
-    val vm = remember { MainViewModel() }
+    val vm = viewModel { MainViewModel() }
 
     MaterialTheme {
         BoxWithConstraints(
